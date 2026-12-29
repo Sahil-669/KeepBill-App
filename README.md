@@ -40,7 +40,7 @@ Thermal receipts fade, PDFs get buried in downloads, and you usually remember a 
 
 ### Free vs. Pro
 - **Free:** Core receipt vault, scanning/cropping, OCR, and warranty tracking.
-- **Pro (One-time unlock):** Warranty expiry notifications + vault backup & export. Available via **[Gumroad](YOUR_GUMROAD_LINK)**.
+- **Pro (One-time unlock):** Warranty expiry notifications + vault backup & export. Available via **[Gumroad](https://sahilajay.gumroad.com/l/keepbill-pro)**.
 
 ### Feedback & Bug Reports
 Found a bug or have a feature request? Open an [Issue](https://github.com/Sahil-669/KeepBill-App/issues) in this repo.
